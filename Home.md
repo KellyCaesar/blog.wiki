@@ -8,16 +8,16 @@ LXBlog 是一个基于 **Astro 7 + Svelte islands** 的内容驱动静态博客�
 
 | 页面 | 内容 |
 | --- | --- |
-| [[QuickStart|🚀 快速开始]] | 环境要求、克隆安装、本地启动 |
-| [[Commands|⌨️ 命令速查]] | 全部 pnpm 命令与脚本一览 |
-| [[Configuration|🔧 配置说明]] | `src/config/*` 全量配置详解与页面开关 |
-| [[Content|📝 内容创作]] | 11 个内容集合的字段与写法 |
-| [[Markdown|🧩 Markdown 扩展]] | 数学公式、Mermaid、提醒块、GitHub 卡片等扩展语法 |
-| [[Features|🎵 功能模块]] | 搜索、评论、音乐播放器、游戏库、看板娘等 |
-| [[Deployment|☁️ 部署指南]] | 静态托管 / Cloudflare Workers / 环境变量 |
-| [[BuildPipeline|🏗️ 构建流水线]] | `pnpm build` 背后的脚本链与生成产物 |
-| [[UpstreamSync|🔄 上游同步]] | 与上游主题仓库同步更新的工作流 |
-| [[FAQ|❓ 常见问题]] | 高频踩坑与解决方案 |
+| [🚀 快速开始](QuickStart) | 环境要求、克隆安装、本地启动 |
+| [⌨️ 命令速查](Commands) | 全部 pnpm 命令与脚本一览 |
+| [🔧 配置说明](Configuration) | `src/config/*` 全量配置详解与页面开关 |
+| [📝 内容创作](Content) | 11 个内容集合的字段与写法 |
+| [🧩 Markdown 扩展](Markdown) | 数学公式、Mermaid、提醒块、GitHub 卡片等扩展语法 |
+| [🎵 功能模块](Features) | 搜索、评论、音乐播放器、游戏库、看板娘等 |
+| [☁️ 部署指南](Deployment) | 静态托管 / Cloudflare Workers / 环境变量 |
+| [🏗️ 构建流水线](BuildPipeline) | `pnpm build` 背后的脚本链与生成产物 |
+| [🔄 上游同步](UpstreamSync) | 与上游主题仓库同步更新的工作流 |
+| [❓ 常见问题](FAQ) | 高频踩坑与解决方案 |
 
 ## 仓库与分支
 
